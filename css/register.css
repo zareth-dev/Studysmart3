@@ -1,0 +1,149 @@
+:root{
+  --bg:#f4f7fb;              /* fondo blanco suave */
+  --card:#ffffff;            /* tarjeta blanca */
+  --primary:#2563eb;         /* azul principal */
+  --primary-dark:#1d4ed8;
+  --primary-light:#3b82f6;
+  --text:#1e293b;            /* texto oscuro */
+  --muted:#64748b;           /* gris suave */
+  --border:#e2e8f0;          /* borde claro */
+}
+
+*{
+  box-sizing:border-box;
+  margin:0;
+  padding:0;
+}
+
+body{
+  font-family: "Inter", sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  min-height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+}
+
+.auth{
+  width:100%;
+  padding:20px;
+  display:flex;
+  justify-content:center;
+}
+
+.card{
+  width:100%;
+  max-width:420px;
+  background: var(--card);
+  padding:40px 30px;
+  border-radius:16px;
+  border:1px solid var(--border);
+  box-shadow:0 20px 40px rgba(0,0,0,.08);
+}
+
+.title{
+  font-size:28px;
+  margin-bottom:8px;
+}
+
+.subtitle{
+  font-size:14px;
+  color: var(--muted);
+  margin-bottom:25px;
+}
+
+.form{
+  display:flex;
+  flex-direction:column;
+  gap:16px;
+}
+
+.field{
+  display:flex;
+  flex-direction:column;
+  gap:6px;
+}
+
+label{
+  font-size:13px;
+  font-weight:600;
+}
+
+input{
+  height:45px;
+  padding:10px;
+  border-radius:10px;
+  border:1px solid var(--border);
+  background:#ffffff;
+  color:var(--text);
+  transition: all .2s ease;
+}
+
+input:focus{
+  outline:none;
+  border-color: var(--primary);
+  box-shadow:0 0 0 3px rgba(37,99,235,.15);
+}
+
+.btn{
+  margin-top:10px;
+  height:48px;
+  border:none;
+  border-radius:12px;
+  background: linear-gradient(135deg, var(--primary), var(--primary-dark));
+  color:white;
+  font-weight:600;
+  cursor:pointer;
+  transition: all .2s ease;
+  box-shadow: 0 8px 20px rgba(37,99,235,.25);
+}
+
+.btn:hover{
+  transform:translateY(-2px);
+  box-shadow: 0 12px 28px rgba(37,99,235,.35);
+}
+
+.foot{
+  margin-top:18px;
+  text-align:center;
+  font-size:14px;
+  color: var(--muted);
+}
+
+.foot a{
+  color: var(--primary);
+  font-weight:600;
+  text-decoration:none;
+}
+
+.foot a:hover{
+  text-decoration:underline;
+}
+
+/* LOGO */
+
+.brand{
+  display:flex;
+  align-items:center;
+  gap:10px;
+  margin-bottom:20px;
+}
+
+.brand__mark{
+  width:40px;
+  height:40px;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  border-radius:12px;
+  background: rgba(37,99,235,.1);
+  border:1px solid rgba(37,99,235,.25);
+  color: var(--primary);
+}
+
+.brand__name{
+  font-weight:700;
+  font-size:16px;
+  color: var(--text);
+}
